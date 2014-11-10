@@ -32,3 +32,5 @@ After putting a 0.1 µF ceramic cap in, the failure rate dropped from 266 failur
 All in all, poorly-designed power supply noise filtering seems to be the definitive cause of the problems I have been experiencing. As a beginner, I had no idea some power supplies are so noisy/some chips are so sensitive, whichever might be the case here :) Thanks again for all the assistance provided!
 
 _Addendum:_ Along with the 100 µF and 0.1 µF caps, I've added a 47 µF, a 10 µF and a 1 µF capacitor. This brought the number of failed packages further down to 23 out of 5000, which corresponds to a 0.46% failure rate.
+
+Hello TMRh20: This is Ralph (vetRalph) from the Arduino Forum. You directed me to this site in response to my question. First, I wanted to thank you and Proz0r for the information on this page.  I added 100uf Capacitors to all the power supply pins and at the pins of the two Arduino Pro Minis. I also soldered 10uf Capacitors directly to the pins of the transceivers. It now works fantastic.  Again, thank you for all your work.  This is exacty what I have been looking for for the past few months.
